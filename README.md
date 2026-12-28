@@ -117,7 +117,6 @@ export const router = createRouter({
 Se ha ejecutado un segundo fujo en actions.
 
 ![captura](./src/docs/basico-1/basico-1-captura-16.png)
-![captura](./src/docs/basico-1/basico-1-captura-17.png)
 ![captura](./src/docs/basico-1/basico-1-captura-18.png)
 ![captura](./src/docs/basico-1/basico-1-captura-19.png)
 
